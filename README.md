@@ -47,6 +47,9 @@ solo) no hacen falta: los usa el juego para actualizarse.
 
 ## Cómo entrar
 
+> **El servidor de prueba es privado por ahora.** Para jugar en línea, pedinos acceso a
+> **nico.romerocuruchet@gmail.com** y te enviamos los datos de conexión.
+
 1. En la pantalla de inicio, elegí **"Create account"** y creá una cuenta con un nombre de usuario y una
    contraseña.
 2. Creá tu personaje (**"New character"**) y entrá con **"Enter the world"**.
