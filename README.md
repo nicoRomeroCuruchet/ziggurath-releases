@@ -13,6 +13,8 @@ todo se gana jugando.
 
 ![La ciudad en ruinas y su zigurat, vista desde arriba](media/ciudad-zigurat.jpg)
 
+![La misma ciudad de noche, con las antorchas encendidas](media/ciudad-zigurat-noche.jpg)
+
 ## Descargar
 
 Última versión: **[descargar Ziggurath](https://github.com/nicoRomeroCuruchet/ziggurath-releases/releases/latest)**
