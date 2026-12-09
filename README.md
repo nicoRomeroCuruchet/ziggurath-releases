@@ -47,8 +47,8 @@ solo) no hacen falta: los usa el juego para actualizarse.
 
 ## Cómo entrar
 
-> **El servidor de prueba es privado por ahora.** Para jugar en línea, pedinos acceso a
-> **nico.romerocuruchet@gmail.com** y te enviamos los datos de conexión.
+> **Servidor:** `201.32.135.234`. Es la dirección que el juego ofrece al abrirse. Si en la pantalla de
+> inicio ves otra (por ejemplo, la del servidor de prueba anterior), borrala y escribí esa.
 
 1. En la pantalla de inicio, elegí **"Create account"** y creá una cuenta con un nombre de usuario y una
    contraseña.
